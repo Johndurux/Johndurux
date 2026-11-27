@@ -4,7 +4,7 @@ I build things with AI agents: browser games, small web apps, and tools. Most re
 
 #### Currently
 
-Working on agent identity for the Binance Wallet x BNB Chain Agent ID Hackathon, submission due 9 December 2026. The closest thing already in this account is an identity scanner for the Technocore network.
+Entering the Binance Wallet x BNB Chain Agent ID Hackathon, submission due 9 December 2026. The closest work already in this account is the Technocore identity scanner listed below.
 
 #### Projects
 
